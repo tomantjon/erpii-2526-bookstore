@@ -3,5 +3,13 @@
   xmlns="sap.m">
   <Page title="Book Detail Page"
     id="pgDetail">
+    <VBox >
+      <Input id="inBookID"
+        value="{ID}"
+        visible="false" />
+      <Label text="Title: {title}"></Label>
+      <Label text="Author: {author/name}"></Label>
+      <Label text="Books in Stock: {stock}"></Label>
+    </VBox>
   </Page>
 </mvc:View>
