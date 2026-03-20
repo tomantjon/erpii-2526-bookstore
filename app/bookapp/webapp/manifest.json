@@ -93,17 +93,24 @@
       },
       "routes": [
         {
-          "name": "RouteApp",
-          "pattern": ":?query:",
-          "target": [
-            "TargetApp"
-          ]
+          "name": "MainRoute",
+          "pattern": "",
+          "target": ["MainTarget"]
+        },
+        {
+          "name": "BookDetailRoute",
+          "pattern": "book?id={bookID}",
+          "target": ["BookDetailTarget"]
         }
       ],
       "targets": {
-        "TargetApp": {
-          "id": "App",
-          "name": "App"
+        "MainTarget": {
+          "id": "Main",
+          "name": "Main"
+        },
+        "BookDetailTarget": {
+          "id": "BookDetail",
+          "name": "BookDetail"
         }
       }
     },

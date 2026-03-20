@@ -1,0 +1,7 @@
+<mvc:View controllerName="my.bookshop.fe.bookapp.controller.BookDetail"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+  <Page title="Book Detail Page"
+    id="pgDetail">
+  </Page>
+</mvc:View>
