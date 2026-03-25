@@ -10,6 +10,16 @@
       <Label text="Title: {title}"></Label>
       <Label text="Author: {author/name}"></Label>
       <Label text="Books in Stock: {stock}"></Label>
+
+      <HBox >
+        <Label labelFor="txtQuantity"
+          text="Nr. Of Books to order"></Label>
+        <Input id="txtQuantity"
+          type="Number"></Input>
+        <Button type="Default"
+          text="Order now!"
+          press="handleOrderPressed"></Button>
+      </HBox>
     </VBox>
   </Page>
 </mvc:View>
